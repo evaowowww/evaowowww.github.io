@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>宥｜personal page</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#e4dfd6;color:#514c46;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}.page{width:min(1040px,calc(100% - 24px));margin:24px auto;background:#f6f2eb;border:1px solid #d8d0c5;box-shadow:0 18px 45px rgba(65,58,50,.08);overflow:hidden}a{color:inherit;text-decoration:none}
+.hero{min-height:500px;padding:70px clamp(28px,8vw,90px);position:relative;display:flex;flex-direction:column;justify-content:center;overflow:hidden;border-bottom:1px solid #d8d0c5}.kicker{font-size:10px;letter-spacing:4px;color:#9b9288;margin-bottom:25px}.name{margin:0;font-family:Georgia,"Noto Serif TC","Songti TC",serif;font-size:clamp(52px,9vw,90px);font-weight:400;letter-spacing:13px;line-height:.95;color:#4f4a44}.name-en{margin:18px 0 0 5px;font:italic 16px Georgia,serif;letter-spacing:5px;color:#938a80}.motto{margin:34px 0 0;max-width:450px;padding-left:17px;border-left:1px solid #aaa095;color:#777067;font-family:"Noto Serif TC","Songti TC",serif;font-size:14px;line-height:2}.meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}.hero>.meta:first-of-type{margin-top:26px}.meta span{border:1px solid #d8d0c5;padding:5px 11px;font-size:10px;color:#857d73;background:#faf8f48c}
+.nav{display:flex;flex-wrap:wrap;background:#eee9e0;border-bottom:1px solid #d8d0c5}.nav a{padding:14px 19px;font-size:10px;letter-spacing:1.5px;color:#81786e;border-right:1px solid #d8d0c5}.nav a:hover{background:#e4ddd3;color:#514c46}.content{padding:0 clamp(25px,7vw,75px)}section{padding:70px 0;border-bottom:1px solid #d8d0c5}.section-top{display:flex;align-items:baseline;gap:14px;margin-bottom:30px}.no{font:italic 13px Georgia,serif;color:#aaa096}h2{margin:0;font-family:Georgia,"Noto Serif TC","Songti TC",serif;font-size:28px;font-weight:400;letter-spacing:4px}.en{margin-left:auto;font-size:9px;letter-spacing:3px;color:#aaa196}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px}.about-text{font-family:"Noto Serif TC","Songti TC",serif;font-size:17px;line-height:2.15;color:#625b53}.tiny{margin-top:25px;font-family:"Noto Sans TC",sans-serif;font-size:11px;line-height:2;color:#938a80}.note{align-self:end;padding:25px 27px;background:#eee9e1;border:1px solid #ddd5ca;transform:rotate(1deg);box-shadow:3px 5px 12px rgba(70,62,53,.045)}.note-title{font-size:9px;letter-spacing:3px;color:#aaa095;margin-bottom:10px}.note p{margin:0;font-family:"Noto Serif TC","Songti TC",serif;font-size:14px;line-height:2;color:#746c63}
+.media-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.media-card{min-height:145px;padding:21px;border:1px solid #d8d0c5;background:#faf8f4;position:relative;display:flex;flex-direction:column;justify-content:flex-end;transition:.2s}.media-card:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(65,58,50,.08)}.media-card:before{content:"";position:absolute;top:18px;left:20px;width:23px;border-top:1px solid #aaa095}.tag{font-size:8px;letter-spacing:2px;color:#aaa095;margin-bottom:8px}.title{font-family:"Noto Serif TC","Songti TC",serif;font-size:15px;color:#5a544d}
+.game-group{margin-bottom:34px}.game-group:last-child{margin-bottom:0}.group-head{display:flex;align-items:center;gap:12px;margin-bottom:13px}.group-name{font-family:"Noto Serif TC","Songti TC",serif;font-size:17px}.group-line{flex:1;border-top:1px solid #d8d0c5}.question{font-size:10px;color:#a39a90}.game-list{display:flex;flex-wrap:wrap;gap:8px}.game{padding:9px 14px;border:1px solid #d8d0c5;background:#faf8f4;font-size:11px;color:#6f675f}
+.fav-group{margin-bottom:38px}.fav-group:last-child{margin-bottom:0}.fav-group-head{display:flex;align-items:center;gap:12px;margin-bottom:13px;font-family:"Noto Serif TC","Songti TC",serif;font-size:17px;color:#625b53}.fav-group-head div{flex:1;border-top:1px solid #d8d0c5}.fav-intro{margin:0 0 24px;font-size:11px;color:#999086}.fav-list{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #d8d0c5;border-left:1px solid #d8d0c5}.fav{min-height:78px;padding:17px;background:#faf8f4;border-right:1px solid #d8d0c5;border-bottom:1px solid #d8d0c5;font-family:"Noto Serif TC","Songti TC",serif;font-size:14px;display:flex;align-items:center}.fav:before{content:"✦";margin-right:10px;color:#a69d92;font-size:9px}
+footer{padding:58px 25px;text-align:center;color:#9b9288}.footer-name{font-family:Georgia,"Noto Serif TC","Songti TC",serif;font-size:25px;letter-spacing:7px;color:#655f58}.farewell{font-family:"Noto Serif TC","Songti TC",serif;font-size:13px;letter-spacing:2px;color:#81786f}footer p{margin:10px 0 0;font-size:10px;letter-spacing:1px}.top{display:inline-block;margin-top:23px;padding:7px 14px;border:1px solid #d8d0c5;font-size:9px;letter-spacing:2px}
+@media(max-width:720px){.page{width:calc(100% - 10px);margin:5px auto}.hero{min-height:455px;padding:55px 9%}.hero:before{font-size:190px;right:-10px;top:15px}.name{font-size:76px;letter-spacing:9px}.nav a{flex:1 0 33.333%;text-align:center;padding:12px 5px}.content{padding:0 8%}.about-grid{grid-template-columns:1fr;gap:25px}.media-grid{grid-template-columns:1fr}.media-card{min-height:115px}.fav-list{grid-template-columns:1fr 1fr}.en{display:none}}
+</style>
+</head>
+<body>
+<div class="page" id="top">
+<header class="hero">
+
+<h1 class="name">宥</h1>
+
+<p class="motto">不太會寫自介。<br>所以大概會像是在報菜名</p>
+<div class="meta"><span>雜食</span><span>夜貓</span><span>社恐</span><span>人機</span></div>
+</header>
+<nav class="nav">
+<a href="#about">ABOUT</a><a href="#books">BOOKS</a><a href="#comics">COMICS</a><a href="#anime">ANIME</a><a href="#games">GAMES</a><a href="#favorites">FAVORITES</a>
+</nav>
+<main class="content">
+<section id="about">
+<div class="section-top"><span class="no">01</span><h2>關於我</h2><span class="en">ABOUT</span></div>
+<div class="about-grid"><div class="about-text"><div class="tiny">INFP ｜ 雙子 ｜ 0613<br>雜食什麼都吃，偶爾寫點東西。<br>虐文愛好者，文筆磨練中。</div></div>
+<div class="note"><div class="note-title">A SMALL NOTE</div><p>不知道反正先寫這樣（？）<br>其他的...想到再補。</p></div></div>
+</section>
+<section id="books"><div class="section-top"><span class="no">02</span><h2>小說</h2><span class="en">BOOKS</span></div><div class="media-grid">
+<div class="media-card"><div class="tag">NOVEL 01</div><div class="title">全知讀者視角</div></div>
+<div class="media-card"><div class="tag">NOVEL 02</div><div class="title">我喜歡你的信息素</div></div>
+<div class="media-card"><div class="tag">NOVEL 03</div><div class="title">全球高考</div></div>
+</div></section>
+<section id="comics"><div class="section-top"><span class="no">03</span><h2>漫畫</h2><span class="en">COMICS</span></div><div class="media-grid" style="grid-template-columns:repeat(2,1fr)">
+<div class="media-card"><div class="tag">COMIC 01</div><div class="title">全知讀者視角</div></div>
+<div class="media-card"><div class="tag">COMIC 02</div><div class="title">偽治癒師的生存之道</div></div>
+</div></section>
+<section id="anime"><div class="section-top"><span class="no">04</span><h2>動漫</h2><span class="en">ANIME</span></div><div class="media-grid">
+<div class="media-card"><div class="tag">ANIME 01</div><div class="title">名偵探柯南</div></div>
+<div class="media-card"><div class="tag">ANIME 02</div><div class="title">時光代理人</div></div>
+<div class="media-card"><div class="tag">ANIME 03</div><div class="title">文豪野犬</div></div>
+</div></section>
+<section id="games"><div class="section-top"><span class="no">05</span><h2>遊戲</h2><span class="en">GAMES</span></div>
+<div class="game-group"><div class="group-head"><div class="group-name">米哈遊</div><div class="group-line"></div></div><div class="game-list"><span class="game">原神</span><span class="game">崩壞：星穹鐵道</span><span class="game">絕區零</span><span class="game">未定事件簿</span></div></div>
+<div class="game-group"><div class="group-head"><div class="group-name">其他</div><div class="group-line"></div></div><div class="game-list"><span class="game">歡迎來到夢樂園</span><span class="game">光遇</span><span class="game">Roblox</span><span class="game">Minecraft</span><span class="game">皮克敏</span><span class="game">世界之外</span></div></div>
+<div class="game-group"><div class="group-head"><div class="group-name">其他的其他</div><span class="question">（？）</span><div class="group-line"></div></div><div class="game-list"><span class="game">血腥畫家戀愛遊戲</span><span class="game">心跳文學部</span><span class="game">怪誕馬戲團</span><span class="game">四目神</span><span class="game">黃昏旅店</span><span class="game">to eat a god</span></div></div>
+</section>
+<section id="favorites"><div class="section-top"><span class="no">06</span><h2>主推</h2><span class="en">FAVORITES</span></div><div class="fav-group">
+<div class="fav-group-head"><span>米哈遊</span><div></div></div>
+<div class="fav-list">
+<div class="fav">魈</div><div class="fav">菲林斯</div><div class="fav">丹恆</div><div class="fav">那刻夏</div><div class="fav">淺羽悠真</div><div class="fav">莫弈</div>
+</div>
+</div>
+<div class="fav-group">
+<div class="fav-group-head"><span>乙遊</span><div></div></div>
+<div class="fav-list">
+<div class="fav">許墨</div><div class="fav">李澤言</div><div class="fav">秦徹</div><div class="fav">夏以晝</div><div class="fav">查理蘇</div>
+</div>
+</div>
+<div class="fav-group">
+<div class="fav-group-head"><span>其他</span><div></div></div>
+<div class="fav-list">
+<div class="fav">瑟琉</div><div class="fav">伊斯雷爾</div><div class="fav">Ruggie</div><div class="fav">Floyd</div><div class="fav">大外聖生</div><div class="fav">塚原音子</div><div class="fav">桐崎次郎</div><div class="fav">宵崎奏</div>
+</div>
+</div></section>
+</main>
+<footer><p class="farewell">若再見不到你，祝你早安、午安、晚安。</p><a class="top" href="#top">↑ BACK TO TOP</a></footer>
+</div>
+</body>
+</html>
